@@ -1,0 +1,625 @@
+{
+  "brand": "Sessão",
+  "brandFull": "Sessão — Cinema",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Nenhum resultado",
+    "previous": "Anterior",
+    "next": "Avançar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "remove": "Remover",
+    "all": "Todos",
+    "theme": "Tema",
+    "actions": "Ações",
+    "status": "Situação",
+    "viewAll": "Ver tudo",
+    "clearFilters": "Limpar filtros",
+    "sortBy": "Ordenar por",
+    "genre": "Gênero",
+    "format": "Formato",
+    "day": "Dia",
+    "total": "Total",
+    "none": "Nenhum",
+    "grid": "Grade",
+    "list": "Lista",
+    "today": "Hoje",
+    "tomorrow": "Amanhã",
+    "yesterday": "Ontem",
+    "ticketsCount_one": "{{count}} ingresso",
+    "ticketsCount_other": "{{count}} ingressos"
+  },
+  "nav": {
+    "home": "Início",
+    "movies": "Em cartaz",
+    "prices": "Preços",
+    "myTickets": "Meus ingressos",
+    "login": "Entrar",
+    "register": "Cadastrar",
+    "dashboard": "Área do gerente"
+  },
+  "appNav": {
+    "boxOfficeSection": "Bilheteria",
+    "programmingSection": "Programação",
+    "accountSection": "Conta",
+    "dashboard": "Visão geral",
+    "sessions": "Sessões",
+    "sales": "Vendas",
+    "movies": "Filmes",
+    "rooms": "Salas",
+    "settings": "Configurações",
+    "notifications": "Notificações",
+    "collapse": "Recolher menu",
+    "logout": "Sair",
+    "viewSite": "Ver o site público",
+    "newSession": "Nova sessão",
+    "todayTitle": "Grade de hoje",
+    "todayDesc_one": "{{count}} sessão programada",
+    "todayDesc_other": "{{count}} sessões programadas",
+    "openSchedule": "Abrir a grade"
+  },
+  "notifications": {
+    "nextSession": "{{movie}} entra na {{room}}",
+    "almostFull": "{{movie}} está com {{percent}} de ocupação",
+    "halfPriceLow_one": "{{movie}}: resta {{count}} meia-entrada",
+    "halfPriceLow_other": "{{movie}}: restam {{count}} meias-entradas"
+  },
+  "auth": {
+    "loginTitle": "Entrar na área do gerente",
+    "loginSubtitle": "Monte a grade, acompanhe a bilheteria e feche o caixa do dia.",
+    "registerTitle": "Criar conta",
+    "registerSubtitle": "Cadastre-se para comprar ingresso e guardar seus lugares favoritos.",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome completo",
+    "remember": "Lembrar de mim",
+    "forgot": "Esqueci a senha",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando",
+    "registerCta": "Criar conta",
+    "registering": "Criando",
+    "noAccount": "Ainda não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "loginLink": "Entrar",
+    "loginError": "Não foi possível entrar. Confira os dados e tente de novo.",
+    "loginSuccess": "Bem-vindo de volta.",
+    "registerSuccess": "Conta criada com sucesso.",
+    "demoTitle": "Conta de demonstração",
+    "demoHint": "Qualquer e-mail e senha entram nesta demonstração.",
+    "terms": "Li e aceito os termos de compra e a política de meia-entrada.",
+    "acceptTerms": "Aceite os termos para continuar."
+  },
+  "cookie": {
+    "title": "Cookies",
+    "desc": "Usamos cookies para lembrar o cinema escolhido, o idioma e o tema.",
+    "accept": "Aceitar",
+    "decline": "Recusar",
+    "policy": "Política de privacidade"
+  },
+  "footer": {
+    "tagline": "Rede de cinemas com venda de ingresso online, escolha de poltrona e meia-entrada dentro da lei.",
+    "rights": "Todos os direitos reservados.",
+    "theaters": "Nossos cinemas",
+    "links": "Links",
+    "priceTable": "Tabela de preços",
+    "privacy": "Privacidade",
+    "terms": "Termos de uso",
+    "help": "Ajuda"
+  },
+  "rating": {
+    "L": "Livre para todos os públicos",
+    "10": "Não recomendado para menores de 10 anos",
+    "12": "Não recomendado para menores de 12 anos",
+    "14": "Não recomendado para menores de 14 anos",
+    "16": "Não recomendado para menores de 16 anos",
+    "18": "Não recomendado para menores de 18 anos"
+  },
+  "audio": {
+    "dublado": "Dublado",
+    "legendado": "Legendado"
+  },
+  "channel": {
+    "site": "Site",
+    "app": "Aplicativo",
+    "bilheteria": "Bilheteria",
+    "totem": "Totem"
+  },
+  "ticketKind": {
+    "inteira": "Inteira",
+    "meia": "Meia-entrada"
+  },
+  "status": {
+    "movie": {
+      "emCartaz": "Em cartaz",
+      "emBreve": "Em breve",
+      "encerrado": "Encerrado"
+    },
+    "ticket": {
+      "valido": "Válido",
+      "usado": "Usado",
+      "cancelado": "Cancelado"
+    }
+  },
+  "seat": {
+    "screen": "Tela",
+    "state": {
+      "livre": "Livre",
+      "selecionada": "Selecionada",
+      "ocupada": "Ocupada",
+      "bloqueada": "Bloqueada"
+    },
+    "kind": {
+      "normal": "Comum",
+      "pcd": "PCD",
+      "acompanhante": "Acompanhante",
+      "obeso": "Assento largo"
+    }
+  },
+  "sessions": {
+    "seatsLeft_one": "{{count}} lugar livre",
+    "seatsLeft_other": "{{count}} lugares livres",
+    "halfFrom": "Meia a {{price}}",
+    "soldOut": "Esgotada"
+  },
+  "combos": {
+    "atCounter": "retirada no balcão"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Destaque da semana",
+      "cta_one": "Ver a única sessão",
+      "cta_other": "Ver as {{count}} sessões",
+      "trailer": "Assistir ao trailer",
+      "trailerOf": "Trailer de {{title}}",
+      "trailerHint": "O trailer abriria aqui no player do cinema. Nesta demonstração, ele é uma imagem.",
+      "distributor": "Distribuição: {{name}}"
+    },
+    "today": {
+      "title": "Em cartaz hoje",
+      "subtitle": "Os filmes com sessão marcada para as próximas horas.",
+      "empty": "Nenhuma sessão hoje",
+      "emptyDesc": "A grade de amanhã já está publicada — dê uma olhada em Em cartaz."
+    },
+    "soon": {
+      "title": "Estreias da semana",
+      "subtitle": "O que entra em cartaz nos próximos dias.",
+      "empty": "Nenhuma estreia programada"
+    },
+    "combos": {
+      "title": "Bomboniere",
+      "subtitle": "Combos com preço de site, retirados no balcão antes da sessão.",
+      "hint": "Preço de site"
+    },
+    "theaters": {
+      "title": "Cinemas da rede",
+      "subtitle": "Três unidades, oito salas e sessão todo dia."
+    },
+    "stats": {
+      "movies": "Filmes em cartaz",
+      "sessionsToday": "Sessões hoje",
+      "theaters": "Cinemas",
+      "rooms": "Salas"
+    }
+  },
+  "movies": {
+    "title": "Em cartaz",
+    "subtitle": "Filtre por gênero, formato e dia — a lista olha a grade, não o cadastro.",
+    "searchPlaceholder": "Título, direção ou elenco",
+    "count_one": "{{count}} filme",
+    "count_other": "{{count}} filmes",
+    "empty": "Nada com esses filtros",
+    "emptyDesc": "Tente outro dia da grade ou remova o formato escolhido.",
+    "releaseOn": "Estreia em {{date}}",
+    "noSessions": "Sem sessão programada",
+    "sessionsCount_one": "{{count}} sessão",
+    "sessionsCount_other": "{{count}} sessões",
+    "sort": {
+      "estreia": "Estreia",
+      "nota": "Nota da crítica",
+      "titulo": "Título",
+      "duracao": "Duração"
+    }
+  },
+  "movie": {
+    "sessionsTitle": "Sessões",
+    "sessionsSubtitle": "Escolha o dia, o cinema e o horário. A poltrona vem na próxima tela.",
+    "sheet": "Ficha técnica",
+    "director": "Direção",
+    "distributor": "Distribuidora",
+    "duration": "Duração",
+    "rating": "Classificação",
+    "cast": "Elenco",
+    "similar": "Você também pode gostar",
+    "noSessions": "Sem sessão nesta semana",
+    "noSessionsDesc": "A grade deste filme ainda não foi publicada."
+  },
+  "session": {
+    "pageTitle": "Poltronas — {{title}}",
+    "pickSeats": "Escolha as poltronas",
+    "maxSeats_one": "Até {{count}} poltrona por compra",
+    "maxSeats_other": "Até {{count}} poltronas por compra",
+    "summary": "Resumo",
+    "clear": "Limpar",
+    "emptySelection": "Toque em uma poltrona livre no mapa para começar.",
+    "halfLeft_one": "Resta {{count}} meia-entrada nesta sessão.",
+    "halfLeft_other": "Restam {{count}} meias-entradas nesta sessão.",
+    "seatsChosen": "Poltronas escolhidas",
+    "buy": "Comprar ingressos",
+    "buyHint": "Nesta demonstração o pagamento é simulado e o ingresso vai direto para Meus ingressos.",
+    "bought_one": "{{count}} ingresso comprado.",
+    "bought_other": "{{count}} ingressos comprados.",
+    "occupancy": "Ocupação",
+    "errors": {
+      "ocupada": "Essa poltrona já foi vendida.",
+      "bloqueada": "Essa poltrona está fora de uso.",
+      "sem-meia": "A cota de meia-entrada desta sessão acabou.",
+      "limit_one": "Você pode escolher no máximo {{count}} poltrona por compra.",
+      "limit_other": "Você pode escolher no máximo {{count}} poltronas por compra.",
+      "halfSoldOut": "A cota de meia-entrada desta sessão acabou.",
+      "noSeats": "Escolha ao menos uma poltrona."
+    }
+  },
+  "myTickets": {
+    "title": "Meus ingressos",
+    "subtitle": "O código de retirada abre a catraca e o totem.",
+    "since": "Cliente desde {{date}}",
+    "points": "Pontos",
+    "browse": "Ver o que está em cartaz",
+    "canceled": "Ingresso {{code}} cancelado.",
+    "emptyDesc": "Quando comprar, o ingresso aparece aqui com o código de retirada.",
+    "groups": {
+      "proximos": "Próximos",
+      "usados": "Usados",
+      "cancelados": "Cancelados"
+    },
+    "empty": {
+      "proximos": "Nenhum ingresso para as próximas sessões",
+      "usados": "Nenhum ingresso usado",
+      "cancelados": "Nenhum ingresso cancelado"
+    },
+    "stats": {
+      "total": "Ingressos",
+      "upcoming": "Próximas sessões",
+      "spent": "Total gasto"
+    }
+  },
+  "tickets": {
+    "seat": "Poltrona",
+    "code": "Código",
+    "cancel": "Cancelar"
+  },
+  "prices": {
+    "title": "Preços",
+    "subtitle": "O valor depende do formato da sala e do dia. A meia-entrada segue a lei federal.",
+    "halfLabel": "Meia a {{price}}",
+    "roomsCount": "Salas",
+    "sessionsCount": "Sessões na grade",
+    "tableTitle": "Tabela por dia e formato",
+    "tableSubtitle": "Inteira em destaque, meia-entrada ao lado.",
+    "weekday": "Dia da semana",
+    "tableNote": "Os valores saem da grade publicada: mudar o preço de uma sessão no painel muda esta tabela.",
+    "half": {
+      "title": "Meia-entrada",
+      "intro": "Por lei, até {{percent}} dos assentos de cada sessão podem ser vendidos pela metade do preço. O mapa mostra quantas ainda restam antes de você escolher.",
+      "items": {
+        "student": "Estudantes com carteira válida",
+        "senior": "Pessoas com 60 anos ou mais",
+        "youth": "Jovens de 15 a 29 anos de baixa renda",
+        "disability": "Pessoas com deficiência e um acompanhante",
+        "teacher": "Professores da rede pública"
+      },
+      "note_one": "Cada compra leva no máximo {{count}} ingresso, e o documento é conferido na entrada da sala.",
+      "note_other": "Cada compra leva no máximo {{count}} ingressos, e o documento é conferido na entrada da sala."
+    },
+    "quota": {
+      "title": "Cota por sala",
+      "subtitle": "Quantas meias-entradas cabem em cada sala da rede.",
+      "capacity_one": "{{count}} lugar utilizável",
+      "capacity_other": "{{count}} lugares utilizáveis",
+      "seats_one": "{{count}} meia",
+      "seats_other": "{{count}} meias"
+    },
+    "faq": {
+      "title": "Perguntas frequentes",
+      "half": {
+        "q": "Como comprovo o direito à meia-entrada?",
+        "a": "Apresente o documento na entrada da sala. Sem o documento, a diferença é cobrada no balcão antes de você entrar."
+      },
+      "refund": {
+        "q": "Posso cancelar um ingresso comprado?",
+        "a": "Sim, até o início da sessão. A poltrona volta imediatamente para o mapa e fica disponível para outra pessoa."
+      },
+      "child": {
+        "q": "Crianças pagam ingresso?",
+        "a": "Crianças de até 3 anos entram sem ingresso desde que fiquem no colo. A partir dos 4 anos, pagam meia-entrada."
+      },
+      "combo": {
+        "q": "O combo da bomboniere pode ser comprado junto?",
+        "a": "O preço de site vale no balcão apresentando o código do ingresso. Nesta demonstração o combo não entra no carrinho."
+      },
+      "seats": {
+        "q": "O que são as poltronas com marcação diferente no mapa?",
+        "a": "São os lugares para cadeirante, o assento do acompanhante ao lado e as poltronas largas. Eles são vendidos normalmente, com prioridade de uso."
+      },
+      "payment": {
+        "q": "Quais formas de pagamento vocês aceitam?",
+        "a": "Cartão, Pix e vale-cultura no site; dinheiro só na bilheteria. Nesta demonstração nada é cobrado."
+      }
+    },
+    "cta": {
+      "title": "Escolheu o filme?",
+      "subtitle": "A poltrona é escolhida na hora da compra, com o mapa da sala aberto.",
+      "button": "Ver a programação"
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "text": "O link pode ter expirado junto com a sessão. Volte ao início ou veja o que está em cartaz.",
+    "home": "Ir para o início",
+    "movies": "Em cartaz"
+  },
+  "dashboard": {
+    "title": "Visão geral",
+    "subtitle": "Bilheteria do dia, grade das próximas horas e o que está vendendo na semana.",
+    "kpi": {
+      "tickets": "Ingressos hoje",
+      "ticketsHint": "Contados pela data da sessão",
+      "occupancy": "Ocupação média",
+      "occupancyHint": "Vendidos sobre a capacidade das salas",
+      "boxOffice": "Bilheteria",
+      "boxOfficeHint": "Soma dos ingressos não cancelados",
+      "average": "Ticket médio",
+      "averageHint": "A meia-entrada puxa este número para baixo"
+    },
+    "chart": {
+      "title": "Bilheteria por dia",
+      "window_one": "Da véspera até amanhã",
+      "window_other": "Da véspera aos próximos {{count}} dias",
+      "series": "Bilheteria"
+    },
+    "slots": {
+      "title": "Ocupação por horário",
+      "hint": "A matinê é fraca; a sessão da noite lota.",
+      "series": "Ocupação"
+    },
+    "upcoming": {
+      "title": "Próximas sessões",
+      "empty": "Nenhuma sessão à frente",
+      "emptyDesc": "Publique a grade dos próximos dias para o site voltar a vender."
+    },
+    "ranking": {
+      "title": "Ranking de filmes",
+      "window": "Semana publicada",
+      "empty": "Sem venda no período"
+    },
+    "shortcuts": {
+      "schedule": "Montar a grade",
+      "scheduleDesc": "Sessões por dia e sala, com validação de conflito",
+      "movies": "Cadastrar filme",
+      "moviesDesc": "Duração, classificação, gêneros e cartaz",
+      "sales": "Conferir a bilheteria",
+      "salesDesc": "Ingressos vendidos, canal e estorno"
+    }
+  },
+  "moviesAdmin": {
+    "title": "Filmes",
+    "subtitle": "O cadastro que alimenta a grade: mudar a duração muda o fim de toda sessão do filme.",
+    "new": "Novo filme",
+    "create": "Cadastrar filme",
+    "edit": "Editar filme",
+    "saved": "Filme salvo.",
+    "removed": "Filme removido junto com as sessões dele.",
+    "confirmRemove": "Remover {{title}}? As sessões e os ingressos desse filme saem junto.",
+    "empty": "Nenhum filme cadastrado",
+    "emptyDesc": "Cadastre o primeiro título para começar a montar a grade.",
+    "searchPlaceholder": "Título, direção, distribuidora",
+    "columns": {
+      "movie": "Filme",
+      "distributor": "Distribuidora",
+      "duration": "Duração",
+      "rating": "Classificação",
+      "release": "Estreia",
+      "sessions": "Sessões"
+    },
+    "form": {
+      "title": "Título",
+      "originalTitle": "Título original",
+      "synopsis": "Sinopse",
+      "director": "Direção",
+      "distributor": "Distribuidora",
+      "duration": "Duração (min)",
+      "durationHint": "Entra na conta do fim da sessão, junto com a limpeza da sala.",
+      "rating": "Classificação indicativa",
+      "release": "Estreia",
+      "score": "Nota da crítica",
+      "poster": "Semente do cartaz",
+      "posterHint": "A imagem é determinística: a mesma semente devolve sempre o mesmo cartaz.",
+      "genres": "Gêneros",
+      "cast": "Elenco",
+      "castHint": "Um nome por linha."
+    }
+  },
+  "sessionsAdmin": {
+    "title": "Sessões",
+    "subtitle": "A grade por dia e sala. Duas sessões não podem dividir a mesma sala no mesmo intervalo.",
+    "new": "Nova sessão",
+    "create": "Criar sessão",
+    "edit": "Editar sessão",
+    "formSubtitle": "O fim é calculado com a duração do filme mais a limpeza da sala.",
+    "saved": "Sessão salva.",
+    "removed": "Sessão removida.",
+    "confirmRemove": "Remover a sessão de {{title}} das {{time}}? Os ingressos vendidos saem junto.",
+    "conflict": "A sala está ocupada por {{title}}, que começa às {{start}} e só libera às {{free}}.",
+    "dayCount_one": "{{count}} sessão neste cinema",
+    "dayCount_other": "{{count}} sessões neste cinema",
+    "addHere": "Adicionar aqui",
+    "emptyRoom": "Sala livre o dia inteiro.",
+    "noRooms": "Este cinema não tem sala cadastrada",
+    "roomMeta": "{{kind}} · {{rows}} fileiras × {{seats}} lugares · limpeza de {{cleanup}} min",
+    "endsAt": "Filme até {{movie}} · sala livre {{free}}",
+    "form": {
+      "movie": "Filme",
+      "room": "Sala",
+      "startsAt": "Início",
+      "audio": "Áudio",
+      "priceFull": "Inteira",
+      "priceHalf": "Meia-entrada"
+    }
+  },
+  "sessionEditor": {
+    "pageTitle": "Sessão — {{title}}",
+    "subtitle": "{{date}} às {{time}} · {{room}}",
+    "viewPublic": "Ver no site",
+    "window": "Janela da sala",
+    "windowDesc": "Começa {{start}}, o filme termina {{movie}} e, com {{cleanup}} min de limpeza, a sala só vaga {{free}}.",
+    "tabs": {
+      "data": "Dados",
+      "seats": "Poltronas",
+      "sales": "Vendas"
+    },
+    "stats": {
+      "capacity": "Capacidade",
+      "sold": "Vendidos",
+      "blocked": "Bloqueadas",
+      "half": "Meias disponíveis",
+      "revenue": "Receita da sessão"
+    },
+    "seats": {
+      "hint": "Clique numa poltrona livre para tirá-la de circulação por manutenção. Poltrona vendida não pode ser bloqueada.",
+      "blocked": "Poltrona {{seat}} bloqueada para manutenção.",
+      "released": "Poltrona {{seat}} liberada para venda.",
+      "occupied": "A poltrona {{seat}} já foi vendida — cancele o ingresso antes de bloquear."
+    },
+    "sales": {
+      "empty": "Nenhum ingresso vendido",
+      "emptyDesc": "As vendas desta sessão aparecem aqui assim que o site emitir o primeiro ingresso."
+    }
+  },
+  "rooms": {
+    "title": "Salas",
+    "subtitle": "Fileiras, corredores e limpeza. A capacidade não conta a poltrona quebrada.",
+    "new": "Nova sala",
+    "create": "Cadastrar sala",
+    "edit": "Editar sala",
+    "formSubtitle": "As fileiras são geradas por quantidade: A, B, C… até o número informado.",
+    "saved": "Sala salva.",
+    "empty": "Nenhuma sala cadastrada",
+    "emptyDesc": "Cadastre uma sala para poder programar sessões nela.",
+    "capacity": "Capacidade",
+    "layout": "Fileiras × lugares",
+    "aisles": "Corredor após",
+    "cleanup": "Limpeza",
+    "minutes_one": "{{count}} minuto",
+    "minutes_other": "{{count}} minutos",
+    "special": "Assentos especiais",
+    "blocked": "Fora de uso",
+    "halfCap": "Cota de meia",
+    "occupancy_one": "Ocupação do último dia",
+    "occupancy_other": "Ocupação dos últimos {{count}} dias",
+    "upcoming_one": "{{count}} sessão à frente",
+    "upcoming_other": "{{count}} sessões à frente",
+    "seeSchedule": "Ver na grade",
+    "form": {
+      "name": "Nome",
+      "theater": "Cinema",
+      "kind": "Recurso",
+      "kindHint": "Define o formato padrão e o preço sugerido das sessões.",
+      "cleanup": "Limpeza (min)",
+      "cleanupHint": "Somado à duração do filme para saber quando a sala vaga.",
+      "rows": "Fileiras",
+      "seatsPerRow": "Lugares por fileira",
+      "aisles": "Corredor após os assentos",
+      "aislesHint": "Números separados por vírgula, ex.: 4, 12.",
+      "preview": "Grade de {{seats}} lugares antes de descontar as poltronas fora de uso."
+    }
+  },
+  "sales": {
+    "title": "Vendas",
+    "subtitle": "Todo ingresso emitido, com canal, tipo e estorno em um clique.",
+    "range": "Período",
+    "rangeDays_one": "Hoje",
+    "rangeDays_other": "Últimos {{count}} dias",
+    "markUsed": "Marcar como usado",
+    "refund": "Estornar",
+    "used": "Ingresso {{code}} marcado como usado.",
+    "refunded": "Ingresso {{code}} estornado e poltrona liberada.",
+    "columns": {
+      "customer": "Cliente",
+      "session": "Sessão",
+      "kind": "Tipo",
+      "channel": "Canal",
+      "price": "Valor"
+    },
+    "kpi": {
+      "tickets": "Ingressos",
+      "ticketsHint_one": "No dia de hoje",
+      "ticketsHint_other": "Nos últimos {{count}} dias",
+      "revenue": "Receita",
+      "revenueHint": "Cancelados já descontados",
+      "half": "Meias-entradas",
+      "halfHint_one": "Contra {{count}} inteira",
+      "halfHint_other": "Contra {{count}} inteiras",
+      "canceled": "Cancelados",
+      "canceledHint": "A poltrona volta para o mapa"
+    },
+    "channels": {
+      "title": "Canal de venda",
+      "hint": "De onde saiu cada ingresso do período.",
+      "table": "Receita por canal"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Perfil, dados da rede, preços padrão e preferências desta demonstração.",
+    "saved": "Alterações salvas.",
+    "tabs": {
+      "profile": "Perfil",
+      "network": "Rede",
+      "prices": "Preços",
+      "prefs": "Preferências"
+    },
+    "profile": {
+      "name": "Nome",
+      "email": "E-mail",
+      "role": "Cargo",
+      "theater": "Cinema",
+      "phone": "Telefone"
+    },
+    "network": {
+      "name": "Razão social",
+      "document": "CNPJ",
+      "address": "Endereço",
+      "city": "Cidade",
+      "site": "Site",
+      "units": "Unidades",
+      "roomsCount_one": "{{count}} sala",
+      "roomsCount_other": "{{count}} salas"
+    },
+    "rules": {
+      "cleanup": "Limpeza padrão (min)",
+      "onlineFee": "Taxa de conveniência",
+      "halfShare": "Cota de meia-entrada",
+      "halfShareHint": "A lei federal fixa em {{percent}} dos assentos de cada sessão.",
+      "maxSeats": "Poltronas por compra",
+      "maxSeatsHint": "Limite aplicado ao mapa do site.",
+      "allowRefund": "Permitir estorno pelo site",
+      "allowRefundHint": "O espectador cancela até o início da sessão.",
+      "requireDocument": "Conferir documento da meia",
+      "requireDocumentHint": "A catraca pede o documento antes de liberar a entrada.",
+      "autoRelease": "Liberar poltrona cancelada na hora",
+      "autoReleaseHint": "O lugar volta ao mapa assim que o estorno é confirmado."
+    },
+    "prefs": {
+      "dark": "Tema escuro",
+      "darkHint": "Vale para o painel e para o site público.",
+      "emailAlerts": "Avisos por e-mail",
+      "emailAlertsHint": "Sessão lotada, cota de meia no fim e estorno pedido.",
+      "language": "Idioma",
+      "cookies": "Rever aviso de cookies",
+      "reset": "Recriar dados da demonstração",
+      "resetDone": "Dados recriados com a grade ancorada em agora.",
+      "resetHint": "A grade é relativa ao momento em que a semente é criada. Recriar traz de volta as sessões de hoje."
+    }
+  }
+}

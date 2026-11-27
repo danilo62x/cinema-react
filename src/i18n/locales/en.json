@@ -1,0 +1,625 @@
+{
+  "brand": "Sessão",
+  "brandFull": "Sessão — Cinema",
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "remove": "Remove",
+    "all": "All",
+    "theme": "Theme",
+    "actions": "Actions",
+    "status": "Status",
+    "viewAll": "View all",
+    "clearFilters": "Clear filters",
+    "sortBy": "Sort by",
+    "genre": "Genre",
+    "format": "Format",
+    "day": "Day",
+    "total": "Total",
+    "none": "None",
+    "grid": "Grid",
+    "list": "List",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "yesterday": "Yesterday",
+    "ticketsCount_one": "{{count}} ticket",
+    "ticketsCount_other": "{{count}} tickets"
+  },
+  "nav": {
+    "home": "Home",
+    "movies": "Now showing",
+    "prices": "Prices",
+    "myTickets": "My tickets",
+    "login": "Sign in",
+    "register": "Sign up",
+    "dashboard": "Manager area"
+  },
+  "appNav": {
+    "boxOfficeSection": "Box office",
+    "programmingSection": "Programming",
+    "accountSection": "Account",
+    "dashboard": "Overview",
+    "sessions": "Sessions",
+    "sales": "Sales",
+    "movies": "Movies",
+    "rooms": "Rooms",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "viewSite": "View public site",
+    "newSession": "New session",
+    "todayTitle": "Today's schedule",
+    "todayDesc_one": "{{count}} session scheduled",
+    "todayDesc_other": "{{count}} sessions scheduled",
+    "openSchedule": "Open the schedule"
+  },
+  "notifications": {
+    "nextSession": "{{movie}} starts in {{room}}",
+    "almostFull": "{{movie}} is {{percent}} full",
+    "halfPriceLow_one": "{{movie}}: {{count}} discounted ticket left",
+    "halfPriceLow_other": "{{movie}}: {{count}} discounted tickets left"
+  },
+  "auth": {
+    "loginTitle": "Sign in to the manager area",
+    "loginSubtitle": "Build the schedule, follow the box office and close the day.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Sign up to buy tickets and save your favourite seats.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "remember": "Remember me",
+    "forgot": "Forgot password",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in",
+    "registerCta": "Create account",
+    "registering": "Creating",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in",
+    "loginError": "Could not sign in. Check the details and try again.",
+    "loginSuccess": "Welcome back.",
+    "registerSuccess": "Account created.",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password work in this demo.",
+    "terms": "I accept the purchase terms and the discounted ticket policy.",
+    "acceptTerms": "Accept the terms to continue."
+  },
+  "cookie": {
+    "title": "Cookies",
+    "desc": "We use cookies to remember your theater, language and theme.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "policy": "Privacy policy"
+  },
+  "footer": {
+    "tagline": "A cinema chain with online tickets, seat picking and lawful half-price tickets.",
+    "rights": "All rights reserved.",
+    "theaters": "Our theaters",
+    "links": "Links",
+    "priceTable": "Price table",
+    "privacy": "Privacy",
+    "terms": "Terms of use",
+    "help": "Help"
+  },
+  "rating": {
+    "L": "Suitable for all ages",
+    "10": "Not recommended under 10",
+    "12": "Not recommended under 12",
+    "14": "Not recommended under 14",
+    "16": "Not recommended under 16",
+    "18": "Not recommended under 18"
+  },
+  "audio": {
+    "dublado": "Dubbed",
+    "legendado": "Subtitled"
+  },
+  "channel": {
+    "site": "Website",
+    "app": "App",
+    "bilheteria": "Box office",
+    "totem": "Kiosk"
+  },
+  "ticketKind": {
+    "inteira": "Full price",
+    "meia": "Half price"
+  },
+  "status": {
+    "movie": {
+      "emCartaz": "Now showing",
+      "emBreve": "Coming soon",
+      "encerrado": "Ended"
+    },
+    "ticket": {
+      "valido": "Valid",
+      "usado": "Used",
+      "cancelado": "Cancelled"
+    }
+  },
+  "seat": {
+    "screen": "Screen",
+    "state": {
+      "livre": "Available",
+      "selecionada": "Selected",
+      "ocupada": "Taken",
+      "bloqueada": "Out of service"
+    },
+    "kind": {
+      "normal": "Standard",
+      "pcd": "Wheelchair space",
+      "acompanhante": "Companion",
+      "obeso": "Wide seat"
+    }
+  },
+  "sessions": {
+    "seatsLeft_one": "{{count}} seat left",
+    "seatsLeft_other": "{{count}} seats left",
+    "halfFrom": "Half price {{price}}",
+    "soldOut": "Sold out"
+  },
+  "combos": {
+    "atCounter": "picked up at the counter"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Featured this week",
+      "cta_one": "See the only session",
+      "cta_other": "See all {{count}} sessions",
+      "trailer": "Watch the trailer",
+      "trailerOf": "{{title}} trailer",
+      "trailerHint": "The trailer would play here. In this demo it is a still image.",
+      "distributor": "Distributed by {{name}}"
+    },
+    "today": {
+      "title": "Showing today",
+      "subtitle": "Movies with a session on today's schedule.",
+      "empty": "No sessions today",
+      "emptyDesc": "Tomorrow's schedule is already published — take a look at Now showing."
+    },
+    "soon": {
+      "title": "Opening soon",
+      "subtitle": "What arrives on screen in the coming days.",
+      "empty": "No premieres scheduled"
+    },
+    "combos": {
+      "title": "Snack bar",
+      "subtitle": "Online-priced combos, picked up at the counter before the session.",
+      "hint": "Online price"
+    },
+    "theaters": {
+      "title": "Our theaters",
+      "subtitle": "Three venues, eight rooms, sessions every day."
+    },
+    "stats": {
+      "movies": "Movies showing",
+      "sessionsToday": "Sessions today",
+      "theaters": "Theaters",
+      "rooms": "Rooms"
+    }
+  },
+  "movies": {
+    "title": "Now showing",
+    "subtitle": "Filter by genre, format and day — the list reads the schedule, not the catalogue.",
+    "searchPlaceholder": "Title, director or cast",
+    "count_one": "{{count}} movie",
+    "count_other": "{{count}} movies",
+    "empty": "Nothing matches these filters",
+    "emptyDesc": "Try another day or drop the chosen format.",
+    "releaseOn": "Opens on {{date}}",
+    "noSessions": "No sessions scheduled",
+    "sessionsCount_one": "{{count}} session",
+    "sessionsCount_other": "{{count}} sessions",
+    "sort": {
+      "estreia": "Release date",
+      "nota": "Critics score",
+      "titulo": "Title",
+      "duracao": "Runtime"
+    }
+  },
+  "movie": {
+    "sessionsTitle": "Sessions",
+    "sessionsSubtitle": "Pick the day, the theater and the time. Seats come on the next screen.",
+    "sheet": "Details",
+    "director": "Director",
+    "distributor": "Distributor",
+    "duration": "Runtime",
+    "rating": "Rating",
+    "cast": "Cast",
+    "similar": "You may also like",
+    "noSessions": "No sessions this week",
+    "noSessionsDesc": "The schedule for this movie is not published yet."
+  },
+  "session": {
+    "pageTitle": "Seats — {{title}}",
+    "pickSeats": "Pick your seats",
+    "maxSeats_one": "Up to {{count}} seat per purchase",
+    "maxSeats_other": "Up to {{count}} seats per purchase",
+    "summary": "Summary",
+    "clear": "Clear",
+    "emptySelection": "Tap a free seat on the map to start.",
+    "halfLeft_one": "{{count}} half-price ticket left in this session.",
+    "halfLeft_other": "{{count}} half-price tickets left in this session.",
+    "seatsChosen": "Seats chosen",
+    "buy": "Buy tickets",
+    "buyHint": "Payment is simulated in this demo and the ticket goes straight to My tickets.",
+    "bought_one": "{{count}} ticket purchased.",
+    "bought_other": "{{count}} tickets purchased.",
+    "occupancy": "Occupancy",
+    "errors": {
+      "ocupada": "That seat has already been sold.",
+      "bloqueada": "That seat is out of service.",
+      "sem-meia": "The half-price quota for this session is gone.",
+      "limit_one": "You can pick at most {{count}} seat per purchase.",
+      "limit_other": "You can pick at most {{count}} seats per purchase.",
+      "halfSoldOut": "The half-price quota for this session is gone.",
+      "noSeats": "Pick at least one seat."
+    }
+  },
+  "myTickets": {
+    "title": "My tickets",
+    "subtitle": "The pickup code opens the gate and the kiosk.",
+    "since": "Member since {{date}}",
+    "points": "Points",
+    "browse": "See what is showing",
+    "canceled": "Ticket {{code}} cancelled.",
+    "emptyDesc": "Once you buy, the ticket shows up here with its pickup code.",
+    "groups": {
+      "proximos": "Upcoming",
+      "usados": "Used",
+      "cancelados": "Cancelled"
+    },
+    "empty": {
+      "proximos": "No tickets for upcoming sessions",
+      "usados": "No used tickets",
+      "cancelados": "No cancelled tickets"
+    },
+    "stats": {
+      "total": "Tickets",
+      "upcoming": "Upcoming sessions",
+      "spent": "Total spent"
+    }
+  },
+  "tickets": {
+    "seat": "Seat",
+    "code": "Code",
+    "cancel": "Cancel"
+  },
+  "prices": {
+    "title": "Prices",
+    "subtitle": "The price depends on the room format and the day. Half-price follows Brazilian federal law.",
+    "halfLabel": "Half price {{price}}",
+    "roomsCount": "Rooms",
+    "sessionsCount": "Sessions on schedule",
+    "tableTitle": "Table by day and format",
+    "tableSubtitle": "Full price in bold, half price beside it.",
+    "weekday": "Weekday",
+    "tableNote": "The values come from the published schedule: changing a session price in the panel changes this table.",
+    "half": {
+      "title": "Half-price tickets",
+      "intro": "By law, up to {{percent}} of each session's seats can be sold at half price. The map shows how many are left before you choose.",
+      "items": {
+        "student": "Students with a valid ID",
+        "senior": "People aged 60 and over",
+        "youth": "Low-income people aged 15 to 29",
+        "disability": "People with disabilities and one companion",
+        "teacher": "Public school teachers"
+      },
+      "note_one": "Each purchase takes at most {{count}} ticket, and the document is checked at the door.",
+      "note_other": "Each purchase takes at most {{count}} tickets, and the document is checked at the door."
+    },
+    "quota": {
+      "title": "Quota per room",
+      "subtitle": "How many half-price tickets fit in each room.",
+      "capacity_one": "{{count}} usable seat",
+      "capacity_other": "{{count}} usable seats",
+      "seats_one": "{{count}} half",
+      "seats_other": "{{count}} half"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "half": {
+        "q": "How do I prove I am entitled to half price?",
+        "a": "Show the document at the door. Without it, the difference is charged at the counter before you go in."
+      },
+      "refund": {
+        "q": "Can I cancel a purchased ticket?",
+        "a": "Yes, until the session starts. The seat goes straight back to the map for someone else."
+      },
+      "child": {
+        "q": "Do children pay?",
+        "a": "Children up to 3 come in free if they sit on a lap. From 4 years old they pay half price."
+      },
+      "combo": {
+        "q": "Can I buy the snack combo together?",
+        "a": "The online price applies at the counter when you show the ticket code. In this demo the combo does not go into the cart."
+      },
+      "seats": {
+        "q": "What are the seats marked differently on the map?",
+        "a": "They are wheelchair spaces, the companion seat next to them and the wide seats. They sell normally, with priority of use."
+      },
+      "payment": {
+        "q": "Which payment methods do you accept?",
+        "a": "Card, Pix and culture vouchers online; cash only at the box office. Nothing is charged in this demo."
+      }
+    },
+    "cta": {
+      "title": "Picked your movie?",
+      "subtitle": "You pick the seat at checkout, with the room map open.",
+      "button": "See the schedule"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The link may have expired along with the session. Go back home or see what is showing.",
+    "home": "Go home",
+    "movies": "Now showing"
+  },
+  "dashboard": {
+    "title": "Overview",
+    "subtitle": "Today's box office, the next hours on the schedule and what is selling this week.",
+    "kpi": {
+      "tickets": "Tickets today",
+      "ticketsHint": "Counted by session date",
+      "occupancy": "Average occupancy",
+      "occupancyHint": "Sold over the rooms' capacity",
+      "boxOffice": "Box office",
+      "boxOfficeHint": "Sum of tickets not cancelled",
+      "average": "Average ticket",
+      "averageHint": "Half-price tickets pull this number down"
+    },
+    "chart": {
+      "title": "Box office per day",
+      "window_one": "From yesterday to tomorrow",
+      "window_other": "From yesterday to the next {{count}} days",
+      "series": "Box office"
+    },
+    "slots": {
+      "title": "Occupancy by time slot",
+      "hint": "Matinees are quiet; the evening show fills up.",
+      "series": "Occupancy"
+    },
+    "upcoming": {
+      "title": "Upcoming sessions",
+      "empty": "No sessions ahead",
+      "emptyDesc": "Publish the schedule for the coming days so the site starts selling again."
+    },
+    "ranking": {
+      "title": "Movie ranking",
+      "window": "Published week",
+      "empty": "No sales in the period"
+    },
+    "shortcuts": {
+      "schedule": "Build the schedule",
+      "scheduleDesc": "Sessions per day and room, with conflict validation",
+      "movies": "Add a movie",
+      "moviesDesc": "Runtime, rating, genres and poster",
+      "sales": "Check the box office",
+      "salesDesc": "Tickets sold, channel and refunds"
+    }
+  },
+  "moviesAdmin": {
+    "title": "Movies",
+    "subtitle": "The catalogue behind the schedule: changing the runtime changes the end of every session.",
+    "new": "New movie",
+    "create": "Add movie",
+    "edit": "Edit movie",
+    "saved": "Movie saved.",
+    "removed": "Movie removed along with its sessions.",
+    "confirmRemove": "Remove {{title}}? Its sessions and tickets go with it.",
+    "empty": "No movies registered",
+    "emptyDesc": "Add the first title to start building the schedule.",
+    "searchPlaceholder": "Title, director, distributor",
+    "columns": {
+      "movie": "Movie",
+      "distributor": "Distributor",
+      "duration": "Runtime",
+      "rating": "Rating",
+      "release": "Release",
+      "sessions": "Sessions"
+    },
+    "form": {
+      "title": "Title",
+      "originalTitle": "Original title",
+      "synopsis": "Synopsis",
+      "director": "Director",
+      "distributor": "Distributor",
+      "duration": "Runtime (min)",
+      "durationHint": "Feeds the session end time, together with the room cleanup.",
+      "rating": "Age rating",
+      "release": "Release date",
+      "score": "Critics score",
+      "poster": "Poster seed",
+      "posterHint": "The image is deterministic: the same seed always returns the same poster.",
+      "genres": "Genres",
+      "cast": "Cast",
+      "castHint": "One name per line."
+    }
+  },
+  "sessionsAdmin": {
+    "title": "Sessions",
+    "subtitle": "The schedule per day and room. Two sessions cannot share a room at the same time.",
+    "new": "New session",
+    "create": "Create session",
+    "edit": "Edit session",
+    "formSubtitle": "The end is worked out from the runtime plus the room cleanup.",
+    "saved": "Session saved.",
+    "removed": "Session removed.",
+    "confirmRemove": "Remove the {{time}} session of {{title}}? Sold tickets go with it.",
+    "conflict": "The room is taken by {{title}}, which starts at {{start}} and only frees up at {{free}}.",
+    "dayCount_one": "{{count}} session in this theater",
+    "dayCount_other": "{{count}} sessions in this theater",
+    "addHere": "Add here",
+    "emptyRoom": "Room free all day.",
+    "noRooms": "This theater has no rooms",
+    "roomMeta": "{{kind}} · {{rows}} rows × {{seats}} seats · {{cleanup}} min cleanup",
+    "endsAt": "Movie until {{movie}} · room free {{free}}",
+    "form": {
+      "movie": "Movie",
+      "room": "Room",
+      "startsAt": "Starts at",
+      "audio": "Audio",
+      "priceFull": "Full price",
+      "priceHalf": "Half price"
+    }
+  },
+  "sessionEditor": {
+    "pageTitle": "Session — {{title}}",
+    "subtitle": "{{date}} at {{time}} · {{room}}",
+    "viewPublic": "View on the site",
+    "window": "Room window",
+    "windowDesc": "Starts {{start}}, the movie ends {{movie}} and, with {{cleanup}} min of cleanup, the room only frees up at {{free}}.",
+    "tabs": {
+      "data": "Details",
+      "seats": "Seats",
+      "sales": "Sales"
+    },
+    "stats": {
+      "capacity": "Capacity",
+      "sold": "Sold",
+      "blocked": "Out of service",
+      "half": "Half price left",
+      "revenue": "Session revenue"
+    },
+    "seats": {
+      "hint": "Click a free seat to take it out of service. A sold seat cannot be blocked.",
+      "blocked": "Seat {{seat}} taken out of service.",
+      "released": "Seat {{seat}} released for sale.",
+      "occupied": "Seat {{seat}} has already been sold — cancel the ticket before blocking it."
+    },
+    "sales": {
+      "empty": "No tickets sold",
+      "emptyDesc": "Sales for this session show up here as soon as the site issues the first ticket."
+    }
+  },
+  "rooms": {
+    "title": "Rooms",
+    "subtitle": "Rows, aisles and cleanup. Capacity does not count a broken seat.",
+    "new": "New room",
+    "create": "Add room",
+    "edit": "Edit room",
+    "formSubtitle": "Rows are generated by count: A, B, C… up to the number given.",
+    "saved": "Room saved.",
+    "empty": "No rooms registered",
+    "emptyDesc": "Add a room so you can schedule sessions in it.",
+    "capacity": "Capacity",
+    "layout": "Rows × seats",
+    "aisles": "Aisle after",
+    "cleanup": "Cleanup",
+    "minutes_one": "{{count}} minute",
+    "minutes_other": "{{count}} minutes",
+    "special": "Special seats",
+    "blocked": "Out of service",
+    "halfCap": "Half-price quota",
+    "occupancy_one": "Occupancy of the last day",
+    "occupancy_other": "Occupancy of the last {{count}} days",
+    "upcoming_one": "{{count}} session ahead",
+    "upcoming_other": "{{count}} sessions ahead",
+    "seeSchedule": "See on the schedule",
+    "form": {
+      "name": "Name",
+      "theater": "Theater",
+      "kind": "Feature",
+      "kindHint": "Sets the default format and the suggested session price.",
+      "cleanup": "Cleanup (min)",
+      "cleanupHint": "Added to the runtime to know when the room frees up.",
+      "rows": "Rows",
+      "seatsPerRow": "Seats per row",
+      "aisles": "Aisle after seats",
+      "aislesHint": "Comma-separated numbers, e.g. 4, 12.",
+      "preview": "Grid of {{seats}} seats before subtracting the ones out of service."
+    }
+  },
+  "sales": {
+    "title": "Sales",
+    "subtitle": "Every ticket issued, with channel, type and one-click refund.",
+    "range": "Period",
+    "rangeDays_one": "Today",
+    "rangeDays_other": "Last {{count}} days",
+    "markUsed": "Mark as used",
+    "refund": "Refund",
+    "used": "Ticket {{code}} marked as used.",
+    "refunded": "Ticket {{code}} refunded and the seat released.",
+    "columns": {
+      "customer": "Customer",
+      "session": "Session",
+      "kind": "Type",
+      "channel": "Channel",
+      "price": "Amount"
+    },
+    "kpi": {
+      "tickets": "Tickets",
+      "ticketsHint_one": "For today",
+      "ticketsHint_other": "In the last {{count}} days",
+      "revenue": "Revenue",
+      "revenueHint": "Cancellations already deducted",
+      "half": "Half-price tickets",
+      "halfHint_one": "Against {{count}} full price",
+      "halfHint_other": "Against {{count}} full price",
+      "canceled": "Cancelled",
+      "canceledHint": "The seat goes back to the map"
+    },
+    "channels": {
+      "title": "Sales channel",
+      "hint": "Where each ticket in the period came from.",
+      "table": "Revenue per channel"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Profile, chain details, default prices and this demo's preferences.",
+    "saved": "Changes saved.",
+    "tabs": {
+      "profile": "Profile",
+      "network": "Chain",
+      "prices": "Prices",
+      "prefs": "Preferences"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "theater": "Theater",
+      "phone": "Phone"
+    },
+    "network": {
+      "name": "Legal name",
+      "document": "Tax ID",
+      "address": "Address",
+      "city": "City",
+      "site": "Website",
+      "units": "Venues",
+      "roomsCount_one": "{{count}} room",
+      "roomsCount_other": "{{count}} rooms"
+    },
+    "rules": {
+      "cleanup": "Default cleanup (min)",
+      "onlineFee": "Booking fee",
+      "halfShare": "Half-price quota",
+      "halfShareHint": "Federal law sets it at {{percent}} of each session's seats.",
+      "maxSeats": "Seats per purchase",
+      "maxSeatsHint": "Limit applied to the map on the site.",
+      "allowRefund": "Allow refunds on the site",
+      "allowRefundHint": "The viewer cancels until the session starts.",
+      "requireDocument": "Check the half-price document",
+      "requireDocumentHint": "The gate asks for the document before letting people in.",
+      "autoRelease": "Release a cancelled seat right away",
+      "autoReleaseHint": "The seat returns to the map as soon as the refund is confirmed."
+    },
+    "prefs": {
+      "dark": "Dark theme",
+      "darkHint": "Applies to the panel and to the public site.",
+      "emailAlerts": "Email alerts",
+      "emailAlertsHint": "Full session, half-price quota running out and refund requests.",
+      "language": "Language",
+      "cookies": "Review cookie notice",
+      "reset": "Rebuild demo data",
+      "resetDone": "Data rebuilt with the schedule anchored to now.",
+      "resetHint": "The schedule is relative to when the seed is created. Rebuilding brings today's sessions back."
+    }
+  }
+}

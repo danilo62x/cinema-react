@@ -1,0 +1,625 @@
+{
+  "brand": "Sessão",
+  "brandFull": "Sessão — Cine",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Sin resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "remove": "Eliminar",
+    "all": "Todos",
+    "theme": "Tema",
+    "actions": "Acciones",
+    "status": "Estado",
+    "viewAll": "Ver todo",
+    "clearFilters": "Limpiar filtros",
+    "sortBy": "Ordenar por",
+    "genre": "Género",
+    "format": "Formato",
+    "day": "Día",
+    "total": "Total",
+    "none": "Ninguno",
+    "grid": "Cuadrícula",
+    "list": "Lista",
+    "today": "Hoy",
+    "tomorrow": "Mañana",
+    "yesterday": "Ayer",
+    "ticketsCount_one": "{{count}} entrada",
+    "ticketsCount_other": "{{count}} entradas"
+  },
+  "nav": {
+    "home": "Inicio",
+    "movies": "En cartelera",
+    "prices": "Precios",
+    "myTickets": "Mis entradas",
+    "login": "Entrar",
+    "register": "Registrarse",
+    "dashboard": "Área del gerente"
+  },
+  "appNav": {
+    "boxOfficeSection": "Taquilla",
+    "programmingSection": "Programación",
+    "accountSection": "Cuenta",
+    "dashboard": "Resumen",
+    "sessions": "Funciones",
+    "sales": "Ventas",
+    "movies": "Películas",
+    "rooms": "Salas",
+    "settings": "Configuración",
+    "notifications": "Notificaciones",
+    "collapse": "Contraer menú",
+    "logout": "Salir",
+    "viewSite": "Ver el sitio público",
+    "newSession": "Nueva función",
+    "todayTitle": "Cartelera de hoy",
+    "todayDesc_one": "{{count}} función programada",
+    "todayDesc_other": "{{count}} funciones programadas",
+    "openSchedule": "Abrir la cartelera"
+  },
+  "notifications": {
+    "nextSession": "{{movie}} entra en la {{room}}",
+    "almostFull": "{{movie}} está al {{percent}} de ocupación",
+    "halfPriceLow_one": "{{movie}}: queda {{count}} entrada con descuento",
+    "halfPriceLow_other": "{{movie}}: quedan {{count}} entradas con descuento"
+  },
+  "auth": {
+    "loginTitle": "Entrar al área del gerente",
+    "loginSubtitle": "Arma la cartelera, sigue la taquilla y cierra la caja del día.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Regístrate para comprar entradas y guardar tus asientos favoritos.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "remember": "Recordarme",
+    "forgot": "Olvidé mi contraseña",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando",
+    "registerCta": "Crear cuenta",
+    "registering": "Creando",
+    "noAccount": "¿Aún no tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginLink": "Entrar",
+    "loginError": "No se pudo entrar. Revisa los datos e inténtalo de nuevo.",
+    "loginSuccess": "Bienvenido de nuevo.",
+    "registerSuccess": "Cuenta creada.",
+    "demoTitle": "Cuenta de demostración",
+    "demoHint": "Cualquier correo y contraseña funcionan en esta demo.",
+    "terms": "Acepto los términos de compra y la política de entrada con descuento.",
+    "acceptTerms": "Acepta los términos para continuar."
+  },
+  "cookie": {
+    "title": "Cookies",
+    "desc": "Usamos cookies para recordar tu cine, idioma y tema.",
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "policy": "Política de privacidad"
+  },
+  "footer": {
+    "tagline": "Cadena de cines con venta online, selección de asiento y entrada con descuento legal.",
+    "rights": "Todos los derechos reservados.",
+    "theaters": "Nuestros cines",
+    "links": "Enlaces",
+    "priceTable": "Tabla de precios",
+    "privacy": "Privacidad",
+    "terms": "Términos de uso",
+    "help": "Ayuda"
+  },
+  "rating": {
+    "L": "Apta para todo público",
+    "10": "No recomendada para menores de 10",
+    "12": "No recomendada para menores de 12",
+    "14": "No recomendada para menores de 14",
+    "16": "No recomendada para menores de 16",
+    "18": "No recomendada para menores de 18"
+  },
+  "audio": {
+    "dublado": "Doblada",
+    "legendado": "Subtitulada"
+  },
+  "channel": {
+    "site": "Sitio web",
+    "app": "Aplicación",
+    "bilheteria": "Taquilla",
+    "totem": "Tótem"
+  },
+  "ticketKind": {
+    "inteira": "Entrada completa",
+    "meia": "Media entrada"
+  },
+  "status": {
+    "movie": {
+      "emCartaz": "En cartelera",
+      "emBreve": "Próximamente",
+      "encerrado": "Finalizada"
+    },
+    "ticket": {
+      "valido": "Válida",
+      "usado": "Usada",
+      "cancelado": "Cancelada"
+    }
+  },
+  "seat": {
+    "screen": "Pantalla",
+    "state": {
+      "livre": "Libre",
+      "selecionada": "Seleccionada",
+      "ocupada": "Ocupada",
+      "bloqueada": "Bloqueada"
+    },
+    "kind": {
+      "normal": "Estándar",
+      "pcd": "Silla de ruedas",
+      "acompanhante": "Acompañante",
+      "obeso": "Asiento amplio"
+    }
+  },
+  "sessions": {
+    "seatsLeft_one": "{{count}} asiento libre",
+    "seatsLeft_other": "{{count}} asientos libres",
+    "halfFrom": "Media entrada {{price}}",
+    "soldOut": "Agotada"
+  },
+  "combos": {
+    "atCounter": "retiro en el mostrador"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Destacada de la semana",
+      "cta_one": "Ver la única función",
+      "cta_other": "Ver las {{count}} funciones",
+      "trailer": "Ver el tráiler",
+      "trailerOf": "Tráiler de {{title}}",
+      "trailerHint": "El tráiler se reproduciría aquí. En esta demo es una imagen fija.",
+      "distributor": "Distribuye: {{name}}"
+    },
+    "today": {
+      "title": "Hoy en cartelera",
+      "subtitle": "Películas con función en la cartelera de hoy.",
+      "empty": "Sin funciones hoy",
+      "emptyDesc": "La cartelera de mañana ya está publicada — mira En cartelera."
+    },
+    "soon": {
+      "title": "Próximos estrenos",
+      "subtitle": "Lo que llega a la pantalla en los próximos días.",
+      "empty": "Sin estrenos programados"
+    },
+    "combos": {
+      "title": "Confitería",
+      "subtitle": "Combos con precio online, retirados en el mostrador antes de la función.",
+      "hint": "Precio online"
+    },
+    "theaters": {
+      "title": "Cines de la red",
+      "subtitle": "Tres sedes, ocho salas y funciones todos los días."
+    },
+    "stats": {
+      "movies": "Películas en cartelera",
+      "sessionsToday": "Funciones hoy",
+      "theaters": "Cines",
+      "rooms": "Salas"
+    }
+  },
+  "movies": {
+    "title": "En cartelera",
+    "subtitle": "Filtra por género, formato y día — la lista lee la cartelera, no el catálogo.",
+    "searchPlaceholder": "Título, dirección o elenco",
+    "count_one": "{{count}} película",
+    "count_other": "{{count}} películas",
+    "empty": "Nada con estos filtros",
+    "emptyDesc": "Prueba otro día o quita el formato elegido.",
+    "releaseOn": "Estreno el {{date}}",
+    "noSessions": "Sin funciones programadas",
+    "sessionsCount_one": "{{count}} función",
+    "sessionsCount_other": "{{count}} funciones",
+    "sort": {
+      "estreia": "Estreno",
+      "nota": "Nota de la crítica",
+      "titulo": "Título",
+      "duracao": "Duración"
+    }
+  },
+  "movie": {
+    "sessionsTitle": "Funciones",
+    "sessionsSubtitle": "Elige el día, el cine y el horario. Los asientos vienen en la próxima pantalla.",
+    "sheet": "Ficha técnica",
+    "director": "Dirección",
+    "distributor": "Distribuidora",
+    "duration": "Duración",
+    "rating": "Clasificación",
+    "cast": "Elenco",
+    "similar": "También te puede gustar",
+    "noSessions": "Sin funciones esta semana",
+    "noSessionsDesc": "La cartelera de esta película aún no fue publicada."
+  },
+  "session": {
+    "pageTitle": "Asientos — {{title}}",
+    "pickSeats": "Elige los asientos",
+    "maxSeats_one": "Hasta {{count}} asiento por compra",
+    "maxSeats_other": "Hasta {{count}} asientos por compra",
+    "summary": "Resumen",
+    "clear": "Limpiar",
+    "emptySelection": "Toca un asiento libre en el mapa para empezar.",
+    "halfLeft_one": "Queda {{count}} media entrada en esta función.",
+    "halfLeft_other": "Quedan {{count}} medias entradas en esta función.",
+    "seatsChosen": "Asientos elegidos",
+    "buy": "Comprar entradas",
+    "buyHint": "En esta demo el pago es simulado y la entrada va directo a Mis entradas.",
+    "bought_one": "{{count}} entrada comprada.",
+    "bought_other": "{{count}} entradas compradas.",
+    "occupancy": "Ocupación",
+    "errors": {
+      "ocupada": "Ese asiento ya fue vendido.",
+      "bloqueada": "Ese asiento está fuera de servicio.",
+      "sem-meia": "La cuota de media entrada de esta función se agotó.",
+      "limit_one": "Puedes elegir como máximo {{count}} asiento por compra.",
+      "limit_other": "Puedes elegir como máximo {{count}} asientos por compra.",
+      "halfSoldOut": "La cuota de media entrada de esta función se agotó.",
+      "noSeats": "Elige al menos un asiento."
+    }
+  },
+  "myTickets": {
+    "title": "Mis entradas",
+    "subtitle": "El código de retiro abre el torno y el tótem.",
+    "since": "Cliente desde {{date}}",
+    "points": "Puntos",
+    "browse": "Ver la cartelera",
+    "canceled": "Entrada {{code}} cancelada.",
+    "emptyDesc": "Cuando compres, la entrada aparece aquí con su código de retiro.",
+    "groups": {
+      "proximos": "Próximas",
+      "usados": "Usadas",
+      "cancelados": "Canceladas"
+    },
+    "empty": {
+      "proximos": "Sin entradas para las próximas funciones",
+      "usados": "Sin entradas usadas",
+      "cancelados": "Sin entradas canceladas"
+    },
+    "stats": {
+      "total": "Entradas",
+      "upcoming": "Próximas funciones",
+      "spent": "Total gastado"
+    }
+  },
+  "tickets": {
+    "seat": "Asiento",
+    "code": "Código",
+    "cancel": "Cancelar"
+  },
+  "prices": {
+    "title": "Precios",
+    "subtitle": "El precio depende del formato de la sala y del día. La media entrada sigue la ley federal.",
+    "halfLabel": "Media entrada {{price}}",
+    "roomsCount": "Salas",
+    "sessionsCount": "Funciones en cartelera",
+    "tableTitle": "Tabla por día y formato",
+    "tableSubtitle": "Entrada completa en negrita, media entrada al lado.",
+    "weekday": "Día de la semana",
+    "tableNote": "Los valores salen de la cartelera publicada: cambiar el precio de una función en el panel cambia esta tabla.",
+    "half": {
+      "title": "Media entrada",
+      "intro": "Por ley, hasta el {{percent}} de los asientos de cada función puede venderse a mitad de precio. El mapa muestra cuántas quedan antes de elegir.",
+      "items": {
+        "student": "Estudiantes con credencial válida",
+        "senior": "Personas de 60 años o más",
+        "youth": "Jóvenes de 15 a 29 años de bajos ingresos",
+        "disability": "Personas con discapacidad y un acompañante",
+        "teacher": "Docentes de la red pública"
+      },
+      "note_one": "Cada compra lleva como máximo {{count}} entrada, y el documento se verifica en la puerta.",
+      "note_other": "Cada compra lleva como máximo {{count}} entradas, y el documento se verifica en la puerta."
+    },
+    "quota": {
+      "title": "Cuota por sala",
+      "subtitle": "Cuántas medias entradas caben en cada sala.",
+      "capacity_one": "{{count}} asiento utilizable",
+      "capacity_other": "{{count}} asientos utilizables",
+      "seats_one": "{{count}} media",
+      "seats_other": "{{count}} medias"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "half": {
+        "q": "¿Cómo compruebo el derecho a la media entrada?",
+        "a": "Muestra el documento en la puerta. Sin él, la diferencia se cobra en el mostrador antes de entrar."
+      },
+      "refund": {
+        "q": "¿Puedo cancelar una entrada comprada?",
+        "a": "Sí, hasta el inicio de la función. El asiento vuelve al mapa de inmediato para otra persona."
+      },
+      "child": {
+        "q": "¿Los niños pagan?",
+        "a": "Los niños de hasta 3 años entran sin entrada si van en brazos. Desde los 4 años pagan media entrada."
+      },
+      "combo": {
+        "q": "¿Puedo comprar el combo junto?",
+        "a": "El precio online vale en el mostrador mostrando el código de la entrada. En esta demo el combo no entra al carrito."
+      },
+      "seats": {
+        "q": "¿Qué son los asientos marcados distinto en el mapa?",
+        "a": "Son los espacios para silla de ruedas, el asiento del acompañante al lado y los asientos amplios. Se venden normalmente, con prioridad de uso."
+      },
+      "payment": {
+        "q": "¿Qué formas de pago aceptan?",
+        "a": "Tarjeta, Pix y vale cultura en el sitio; efectivo solo en taquilla. En esta demo no se cobra nada."
+      }
+    },
+    "cta": {
+      "title": "¿Ya elegiste la película?",
+      "subtitle": "Eliges el asiento en la compra, con el mapa de la sala abierto.",
+      "button": "Ver la cartelera"
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "El enlace puede haber caducado junto con la función. Vuelve al inicio o mira la cartelera.",
+    "home": "Ir al inicio",
+    "movies": "En cartelera"
+  },
+  "dashboard": {
+    "title": "Resumen",
+    "subtitle": "Taquilla del día, las próximas horas de la cartelera y lo que se vende en la semana.",
+    "kpi": {
+      "tickets": "Entradas hoy",
+      "ticketsHint": "Contadas por la fecha de la función",
+      "occupancy": "Ocupación media",
+      "occupancyHint": "Vendidas sobre la capacidad de las salas",
+      "boxOffice": "Taquilla",
+      "boxOfficeHint": "Suma de las entradas no canceladas",
+      "average": "Ticket medio",
+      "averageHint": "La media entrada baja este número"
+    },
+    "chart": {
+      "title": "Taquilla por día",
+      "window_one": "De la víspera hasta mañana",
+      "window_other": "De la víspera a los próximos {{count}} días",
+      "series": "Taquilla"
+    },
+    "slots": {
+      "title": "Ocupación por horario",
+      "hint": "La matiné es floja; la función nocturna se llena.",
+      "series": "Ocupación"
+    },
+    "upcoming": {
+      "title": "Próximas funciones",
+      "empty": "Sin funciones por delante",
+      "emptyDesc": "Publica la cartelera de los próximos días para que el sitio vuelva a vender."
+    },
+    "ranking": {
+      "title": "Ranking de películas",
+      "window": "Semana publicada",
+      "empty": "Sin ventas en el período"
+    },
+    "shortcuts": {
+      "schedule": "Armar la cartelera",
+      "scheduleDesc": "Funciones por día y sala, con validación de conflictos",
+      "movies": "Registrar película",
+      "moviesDesc": "Duración, clasificación, géneros y afiche",
+      "sales": "Revisar la taquilla",
+      "salesDesc": "Entradas vendidas, canal y reembolsos"
+    }
+  },
+  "moviesAdmin": {
+    "title": "Películas",
+    "subtitle": "El catálogo detrás de la cartelera: cambiar la duración cambia el fin de cada función.",
+    "new": "Nueva película",
+    "create": "Registrar película",
+    "edit": "Editar película",
+    "saved": "Película guardada.",
+    "removed": "Película eliminada junto con sus funciones.",
+    "confirmRemove": "¿Eliminar {{title}}? Sus funciones y entradas se van con ella.",
+    "empty": "Ninguna película registrada",
+    "emptyDesc": "Registra el primer título para empezar a armar la cartelera.",
+    "searchPlaceholder": "Título, dirección, distribuidora",
+    "columns": {
+      "movie": "Película",
+      "distributor": "Distribuidora",
+      "duration": "Duración",
+      "rating": "Clasificación",
+      "release": "Estreno",
+      "sessions": "Funciones"
+    },
+    "form": {
+      "title": "Título",
+      "originalTitle": "Título original",
+      "synopsis": "Sinopsis",
+      "director": "Dirección",
+      "distributor": "Distribuidora",
+      "duration": "Duración (min)",
+      "durationHint": "Alimenta el fin de la función, junto con la limpieza de la sala.",
+      "rating": "Clasificación",
+      "release": "Estreno",
+      "score": "Nota de la crítica",
+      "poster": "Semilla del afiche",
+      "posterHint": "La imagen es determinista: la misma semilla devuelve siempre el mismo afiche.",
+      "genres": "Géneros",
+      "cast": "Elenco",
+      "castHint": "Un nombre por línea."
+    }
+  },
+  "sessionsAdmin": {
+    "title": "Funciones",
+    "subtitle": "La cartelera por día y sala. Dos funciones no pueden compartir sala al mismo tiempo.",
+    "new": "Nueva función",
+    "create": "Crear función",
+    "edit": "Editar función",
+    "formSubtitle": "El fin se calcula con la duración más la limpieza de la sala.",
+    "saved": "Función guardada.",
+    "removed": "Función eliminada.",
+    "confirmRemove": "¿Eliminar la función de {{title}} de las {{time}}? Las entradas vendidas se van con ella.",
+    "conflict": "La sala está ocupada por {{title}}, que empieza a las {{start}} y solo se libera a las {{free}}.",
+    "dayCount_one": "{{count}} función en este cine",
+    "dayCount_other": "{{count}} funciones en este cine",
+    "addHere": "Agregar aquí",
+    "emptyRoom": "Sala libre todo el día.",
+    "noRooms": "Este cine no tiene salas",
+    "roomMeta": "{{kind}} · {{rows}} filas × {{seats}} asientos · limpieza de {{cleanup}} min",
+    "endsAt": "Película hasta {{movie}} · sala libre {{free}}",
+    "form": {
+      "movie": "Película",
+      "room": "Sala",
+      "startsAt": "Inicio",
+      "audio": "Audio",
+      "priceFull": "Entrada completa",
+      "priceHalf": "Media entrada"
+    }
+  },
+  "sessionEditor": {
+    "pageTitle": "Función — {{title}}",
+    "subtitle": "{{date}} a las {{time}} · {{room}}",
+    "viewPublic": "Ver en el sitio",
+    "window": "Ventana de la sala",
+    "windowDesc": "Empieza {{start}}, la película termina {{movie}} y, con {{cleanup}} min de limpieza, la sala se libera {{free}}.",
+    "tabs": {
+      "data": "Datos",
+      "seats": "Asientos",
+      "sales": "Ventas"
+    },
+    "stats": {
+      "capacity": "Capacidad",
+      "sold": "Vendidas",
+      "blocked": "Bloqueadas",
+      "half": "Medias disponibles",
+      "revenue": "Ingresos de la función"
+    },
+    "seats": {
+      "hint": "Haz clic en un asiento libre para retirarlo por mantenimiento. Un asiento vendido no puede bloquearse.",
+      "blocked": "Asiento {{seat}} bloqueado por mantenimiento.",
+      "released": "Asiento {{seat}} liberado para la venta.",
+      "occupied": "El asiento {{seat}} ya fue vendido — cancela la entrada antes de bloquearlo."
+    },
+    "sales": {
+      "empty": "Sin entradas vendidas",
+      "emptyDesc": "Las ventas de esta función aparecen aquí en cuanto el sitio emita la primera entrada."
+    }
+  },
+  "rooms": {
+    "title": "Salas",
+    "subtitle": "Filas, pasillos y limpieza. La capacidad no cuenta el asiento roto.",
+    "new": "Nueva sala",
+    "create": "Registrar sala",
+    "edit": "Editar sala",
+    "formSubtitle": "Las filas se generan por cantidad: A, B, C… hasta el número indicado.",
+    "saved": "Sala guardada.",
+    "empty": "Ninguna sala registrada",
+    "emptyDesc": "Registra una sala para poder programar funciones en ella.",
+    "capacity": "Capacidad",
+    "layout": "Filas × asientos",
+    "aisles": "Pasillo después de",
+    "cleanup": "Limpieza",
+    "minutes_one": "{{count}} minuto",
+    "minutes_other": "{{count}} minutos",
+    "special": "Asientos especiales",
+    "blocked": "Fuera de servicio",
+    "halfCap": "Cuota de media",
+    "occupancy_one": "Ocupación del último día",
+    "occupancy_other": "Ocupación de los últimos {{count}} días",
+    "upcoming_one": "{{count}} función por delante",
+    "upcoming_other": "{{count}} funciones por delante",
+    "seeSchedule": "Ver en la cartelera",
+    "form": {
+      "name": "Nombre",
+      "theater": "Cine",
+      "kind": "Recurso",
+      "kindHint": "Define el formato estándar y el precio sugerido de las funciones.",
+      "cleanup": "Limpieza (min)",
+      "cleanupHint": "Se suma a la duración para saber cuándo se libera la sala.",
+      "rows": "Filas",
+      "seatsPerRow": "Asientos por fila",
+      "aisles": "Pasillo después de los asientos",
+      "aislesHint": "Números separados por coma, ej.: 4, 12.",
+      "preview": "Cuadrícula de {{seats}} asientos antes de descontar los fuera de servicio."
+    }
+  },
+  "sales": {
+    "title": "Ventas",
+    "subtitle": "Cada entrada emitida, con canal, tipo y reembolso en un clic.",
+    "range": "Período",
+    "rangeDays_one": "Hoy",
+    "rangeDays_other": "Últimos {{count}} días",
+    "markUsed": "Marcar como usada",
+    "refund": "Reembolsar",
+    "used": "Entrada {{code}} marcada como usada.",
+    "refunded": "Entrada {{code}} reembolsada y asiento liberado.",
+    "columns": {
+      "customer": "Cliente",
+      "session": "Función",
+      "kind": "Tipo",
+      "channel": "Canal",
+      "price": "Importe"
+    },
+    "kpi": {
+      "tickets": "Entradas",
+      "ticketsHint_one": "En el día de hoy",
+      "ticketsHint_other": "En los últimos {{count}} días",
+      "revenue": "Ingresos",
+      "revenueHint": "Cancelaciones ya descontadas",
+      "half": "Medias entradas",
+      "halfHint_one": "Frente a {{count}} completa",
+      "halfHint_other": "Frente a {{count}} completas",
+      "canceled": "Canceladas",
+      "canceledHint": "El asiento vuelve al mapa"
+    },
+    "channels": {
+      "title": "Canal de venta",
+      "hint": "De dónde salió cada entrada del período.",
+      "table": "Ingresos por canal"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Perfil, datos de la red, precios estándar y preferencias de esta demo.",
+    "saved": "Cambios guardados.",
+    "tabs": {
+      "profile": "Perfil",
+      "network": "Red",
+      "prices": "Precios",
+      "prefs": "Preferencias"
+    },
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "role": "Cargo",
+      "theater": "Cine",
+      "phone": "Teléfono"
+    },
+    "network": {
+      "name": "Razón social",
+      "document": "CIF",
+      "address": "Dirección",
+      "city": "Ciudad",
+      "site": "Sitio web",
+      "units": "Sedes",
+      "roomsCount_one": "{{count}} sala",
+      "roomsCount_other": "{{count}} salas"
+    },
+    "rules": {
+      "cleanup": "Limpieza estándar (min)",
+      "onlineFee": "Cargo por servicio",
+      "halfShare": "Cuota de media entrada",
+      "halfShareHint": "La ley federal la fija en el {{percent}} de los asientos de cada función.",
+      "maxSeats": "Asientos por compra",
+      "maxSeatsHint": "Límite aplicado al mapa del sitio.",
+      "allowRefund": "Permitir reembolso en el sitio",
+      "allowRefundHint": "El espectador cancela hasta el inicio de la función.",
+      "requireDocument": "Verificar documento de media",
+      "requireDocumentHint": "El torno pide el documento antes de dejar entrar.",
+      "autoRelease": "Liberar el asiento cancelado al instante",
+      "autoReleaseHint": "El asiento vuelve al mapa apenas se confirma el reembolso."
+    },
+    "prefs": {
+      "dark": "Tema oscuro",
+      "darkHint": "Vale para el panel y para el sitio público.",
+      "emailAlerts": "Avisos por correo",
+      "emailAlertsHint": "Función llena, cuota de media agotándose y reembolsos solicitados.",
+      "language": "Idioma",
+      "cookies": "Revisar aviso de cookies",
+      "reset": "Recrear datos de la demo",
+      "resetDone": "Datos recreados con la cartelera anclada a ahora.",
+      "resetHint": "La cartelera es relativa al momento en que se crea la semilla. Recrear devuelve las funciones de hoy."
+    }
+  }
+}
